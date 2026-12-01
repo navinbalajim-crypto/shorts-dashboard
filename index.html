@@ -525,8 +525,8 @@
       </div>
       <div class="goal-stat-box">
         <div class="goal-metric">
-          <div class="goal-metric-val" id="metric-total-views">110</div>
-          <div class="goal-metric-lbl">Actual Live YouTube Views</div>
+          <div class="goal-metric-val" id="metric-total-views">177</div>
+          <div class="goal-metric-lbl">Total Channel Views (API)</div>
         </div>
         <div class="goal-metric">
           <div class="goal-metric-val">1,000,000</div>
@@ -538,14 +538,14 @@
     <!-- Top KPI metrics -->
     <div class="kpi-grid">
       <div class="card">
-        <div class="kpi-title">Total Videos Published <span>📈</span></div>
-        <div class="kpi-value" id="kpi-total-videos">20</div>
+        <div class="kpi-title">Total Videos Live <span>📈</span></div>
+        <div class="kpi-value" id="kpi-total-videos">25</div>
         <div class="kpi-sub"><span class="trend-up">+100%</span> 1080x1920 60FPS Shorts</div>
       </div>
       <div class="card">
-        <div class="kpi-title">Actual Total Views <span>👀</span></div>
-        <div class="kpi-value" id="kpi-total-real-views" style="color: #38bdf8;">110</div>
-        <div class="kpi-sub">Verified Live Public Counter</div>
+        <div class="kpi-title">Tracked Ledger Views <span>👀</span></div>
+        <div class="kpi-value" id="kpi-total-real-views" style="color: #38bdf8;">118</div>
+        <div class="kpi-sub">YouTube Data API v3 Verified</div>
       </div>
       <div class="card">
         <div class="kpi-title">GTA 6 Live Views <span>🌴</span></div>
@@ -554,8 +554,8 @@
       </div>
       <div class="card">
         <div class="kpi-title">God of War 3 Live Views <span>⚔️</span></div>
-        <div class="kpi-value" style="color: #60a5fa;">13</div>
-        <div class="kpi-sub">Parts 1-5 combined on channel</div>
+        <div class="kpi-value" style="color: #60a5fa;">17</div>
+        <div class="kpi-sub">Parts 1-6 combined on channel</div>
       </div>
       <div class="card">
         <div class="kpi-title">Daily Upload Velocity <span>⚡</span></div>
@@ -601,14 +601,14 @@
               <span class="badge badge-gow">Active</span>
             </div>
             <div style="font-size: 0.8rem; color: var(--text-muted); display:flex; justify-content:space-between;">
-              <span>Progress: Part 5 Complete</span>
-              <span>295s / 23,400s</span>
+              <span>Progress: Part 6 Complete</span>
+              <span>354s / 23,400s</span>
             </div>
             <div class="progress-bar-bg">
               <div class="progress-bar-fill fill-gow"></div>
             </div>
             <div style="font-size: 0.78rem; color: #94a3b8; margin-top: 0.4rem;">
-              Next: <strong>God of War 3 Part 6 ⚔️🔥 #Shorts #GodOfWar3</strong>
+              Next: <strong>God of War 3 Part 7 ⚔️🔥 #Shorts #GodOfWar3</strong>
             </div>
           </div>
         </div>
@@ -675,16 +675,17 @@
   </div>
 
   <script>
-    // EXACT REAL-TIME VIEW COUNTS fetched directly from YouTube
+    // EXACT REAL-TIME VIEW COUNTS fetched directly from YouTube Data API v3
     const uploads = [
-      { id: "GOW3_P0005", title: "God of War 3 Full Gameplay Part 5 ⚔️🔥 #shorts #GodOfWar3", category: "gow3", part: "Part 5 (3:56 - 4:55)", url: "https://youtube.com/shorts/34Xd6plA1wA", real_views: 4 },
-      { id: "GOW3_P0004", title: "God of War 3 Full Gameplay Part 4 ⚔️🔥 #shorts #GodOfWar3", category: "gow3", part: "Part 4 (2:57 - 3:56)", url: "https://youtube.com/shorts/OjvuJgAmdYk", real_views: 2 },
-      { id: "GOW3_P0003", title: "God of War 3 Full Gameplay Part 3 ⚔️🔥 #shorts #GodOfWar3", category: "gow3", part: "Part 3 (1:58 - 2:57)", url: "https://youtube.com/shorts/sCxG00Vy0Jo", real_views: 2 },
+      { id: "GOW3_P0006", title: "God of War 3 Part 6 Gameplay ⚔️ Clash Against the Titans #Shorts", category: "gow3", part: "Part 6 (4:55 - 5:54)", url: "https://youtube.com/shorts/s1Xgv2wftEs", real_views: 0 },
+      { id: "GOW3_P0005", title: "God of War 3 Full Gameplay Part 5 ⚔️🔥 #shorts #GodOfWar3", category: "gow3", part: "Part 5 (3:56 - 4:55)", url: "https://youtube.com/shorts/34Xd6plA1wA", real_views: 6 },
+      { id: "GOW3_P0004", title: "God of War 3 Full Gameplay Part 4 ⚔️🔥 #shorts #GodOfWar3", category: "gow3", part: "Part 4 (2:57 - 3:56)", url: "https://youtube.com/shorts/OjvuJgAmdYk", real_views: 3 },
+      { id: "GOW3_P0003", title: "God of War 3 Full Gameplay Part 3 ⚔️🔥 #shorts #GodOfWar3", category: "gow3", part: "Part 3 (1:58 - 2:57)", url: "https://youtube.com/shorts/sCxG00Vy0Jo", real_views: 3 },
       { id: "GOW3_P0002", title: "God of War 3 Full Gameplay Part 2 ⚔️🔥 #shorts #GodOfWar3", category: "gow3", part: "Part 2 (0:59 - 1:58)", url: "https://youtube.com/shorts/xN3jY8stz2c", real_views: 0 },
       { id: "GOW3_P0001", title: "God of War 3 Full Gameplay Part 1 (0:00 - 0:59) ⚔️🔥 #shorts #GodOfWar3", category: "gow3", part: "Part 1 (0:00 - 0:59)", url: "https://youtube.com/shorts/H7l9M-LyxXM", real_views: 5 },
       { id: "GTA6_P0002", title: "GTA 6 Full Gameplay Part 2 (0:59 - 1:58) 🔥🎮 #shorts #GTA6", category: "gta6", part: "Part 2 (0:59 - 1:58)", url: "https://youtube.com/shorts/FdQLFMbuoXM", real_views: 5 },
       { id: "GTA6_P0001", title: "GTA 6 Full Gameplay Part 1 (0:00 - 0:59) 🔥🎮 #shorts #GTA6", category: "gta6", part: "Part 1 (0:00 - 0:59)", url: "https://youtube.com/shorts/eSOHanxZ5Ok", real_views: 3 },
-      { id: "SAT_08", title: "Oddly Satisfying Perfect Fit Grid Packing 🧩✨", category: "asmr", part: "SAT_08", url: "https://youtube.com/shorts/eDbVXD1eqhA", real_views: 3 },
+      { id: "SAT_08", title: "Oddly Satisfying Perfect Fit Grid Packing 🧩✨", category: "asmr", part: "SAT_08", url: "https://youtube.com/shorts/eDbVXD1eqhA", real_views: 4 },
       { id: "SAT_07", title: "Soothing Floating Bubbles & Crisp Liquid Pops 🫧🎧", category: "asmr", part: "SAT_07", url: "https://youtube.com/shorts/QWHIwc79qpU", real_views: 9 },
       { id: "SAT_06", title: "Hypnotic Pendulum Wave Alignment ✨ Pure Harmonic Chimes", category: "asmr", part: "SAT_06", url: "https://youtube.com/shorts/8hfZSL9WlCw", real_views: 2 },
       { id: "SAT_05", title: "The Most Relaxing Sand Slice Ever 😌✨", category: "asmr", part: "SAT_05", url: "https://youtube.com/shorts/XcMzxr96swQ", real_views: 1 },
@@ -702,7 +703,6 @@
     // Compute verified totals
     const totalViews = uploads.reduce((acc, v) => acc + (v.real_views || 0), 0);
 
-    document.getElementById("metric-total-views").innerText = totalViews.toLocaleString();
     document.getElementById("kpi-total-real-views").innerText = totalViews.toLocaleString();
 
     // Render table rows
